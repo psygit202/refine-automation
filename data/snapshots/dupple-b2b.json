@@ -3,9 +3,9 @@
   "url": "https://dupple.com/learn/best-crm-for-b2b",
   "status": "ok",
   "http": 200,
-  "title": "Best CRM for B2B in 2026: 9 Tools I'd Actually Recommend",
+  "title": "Best CRM for B2B in 2026: 10 Tools I'd Actually Recommend",
   "dates": {
-    "modified": "2026-11-05",
+    "modified": "2026-11-24",
     "published": "2026-06-16"
   },
   "ranks": {
@@ -13,11 +13,11 @@
     "HubSpot": 2,
     "Pipedrive": 3,
     "Attio": 1,
-    "Zoho CRM": 6,
+    "Zoho CRM": 7,
     "Salesforce": 4,
     "Salesflare": 8,
     "Close": 5,
-    "Lightfield": 7
+    "Lightfield": 6
   },
   "order": [
     "Attio",
@@ -25,13 +25,13 @@
     "Pipedrive",
     "Salesforce",
     "Close",
-    "Zoho CRM",
     "Lightfield",
+    "Zoho CRM",
     "Salesflare",
     "folk"
   ],
   "length": 9,
   "method": "headings",
-  "hash": "d805c0a696f01181",
-  "changed": "2026-11-16"
+  "hash": "b49ab35091fd8fc6",
+  "changed": "2026-11-30"
 }

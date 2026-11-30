@@ -12,27 +12,27 @@
     {
       "id": "premium-shown",
       "label": "folk Premium price shown (folk's pricing page says $48 billed yearly)",
-      "value": "50",
+      "value": null,
       "expected": "50",
-      "ok": true,
+      "ok": false,
       "used_in": "LinkedIn message 3; slide 4"
     },
     {
       "id": "hubspot-starter-shown",
       "label": "HubSpot Starter price shown (HubSpot advertises $7 billed annually)",
-      "value": "20",
+      "value": null,
       "expected": "20",
-      "ok": true,
+      "ok": false,
       "used_in": "Slide 4 footnote"
     },
     {
       "id": "standard-plan-mentioned",
       "label": "Mentions folk's $24 Standard plan",
-      "value": null,
+      "value": "standard plan",
       "expected": "absent",
-      "ok": true,
+      "ok": false,
       "used_in": "LinkedIn message 3"
     }
   ],
-  "changed": "2026-10-06"
+  "changed": "2026-11-30"
 }

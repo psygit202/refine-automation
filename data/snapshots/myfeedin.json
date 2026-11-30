@@ -3,29 +3,27 @@
   "url": "https://myfeedin.co/best-linkedin-chrome-extensions",
   "status": "ok",
   "http": 200,
-  "title": "10 best LinkedIn Chrome extensions in 2026, ranked",
+  "title": "9 best LinkedIn Chrome extensions in 2026, ranked",
   "dates": {
-    "modified": "2026-11-23",
+    "modified": "2026-11-26",
     "published": "2026-01-15"
   },
   "ranks": {
-    "folk": 5,
+    "folk": 4,
     "HubSpot": "mentioned",
     "Pipedrive": "mentioned",
-    "Apollo": 10,
-    "Surfe": 7,
-    "Waalaxy": 6,
-    "Lusha": 9,
+    "Apollo": 9,
+    "Surfe": 6,
+    "Waalaxy": 5,
+    "Lusha": 8,
     "AuthoredUp": 2,
-    "Taplio": 3,
-    "Reepl": 4,
-    "Evaboot": 8,
+    "Reepl": 3,
+    "Evaboot": 7,
     "MyFeedIn": 1
   },
   "order": [
     "MyFeedIn",
     "AuthoredUp",
-    "Taplio",
     "Reepl",
     "folk",
     "Waalaxy",
@@ -34,8 +32,8 @@
     "Lusha",
     "Apollo"
   ],
-  "length": 10,
-  "method": "headings",
-  "hash": "7eb0fcb9c9176dac",
-  "changed": "2026-11-23"
+  "length": 9,
+  "method": "numbered",
+  "hash": "4f0384ab6f6d84e1",
+  "changed": "2026-11-30"
 }
