@@ -18,11 +18,10 @@
     "Lusha": 8,
     "AuthoredUp": 2,
     "Reepl": 3,
-    "Evaboot": 7,
-    "MyFeedIn": 1
+    "Evaboot": 7
   },
   "order": [
-    "MyFeedIn",
+    "(other)",
     "AuthoredUp",
     "Reepl",
     "folk",
@@ -34,6 +33,6 @@
   ],
   "length": 9,
   "method": "numbered",
-  "hash": "4f0384ab6f6d84e1",
-  "changed": "2026-11-30"
+  "hash": "a2e8091092a1855a",
+  "changed": "2026-12-07"
 }

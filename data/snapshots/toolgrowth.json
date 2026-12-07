@@ -46,5 +46,10 @@
   "length": 18,
   "method": "numbered",
   "hash": "0443122ed5fe7209",
-  "changed": "2026-10-12"
+  "changed": "2026-10-12",
+  "last_failure": {
+    "date": "2026-12-07",
+    "status": "blocked",
+    "http": 200
+  }
 }

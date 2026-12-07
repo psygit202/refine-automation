@@ -3,20 +3,27 @@
   "url": "https://www.hellocognito.fr/blog/comment-choisir-son-crm",
   "status": "ok",
   "http": 200,
-  "title": "Choisir son CRM : comparatif Pipedrive, HubSpot, Salesforce",
+  "title": "Meilleur CRM 2026 : comparatif top 10 B2B",
   "dates": {
-    "modified": "2026-06-11",
-    "published": "2026-01-15"
+    "modified": "2026-11-11",
+    "published": "2026-06-10"
   },
   "ranks": {
-    "HubSpot": "mentioned",
-    "Pipedrive": 1
+    "HubSpot": 1,
+    "Pipedrive": 5,
+    "Zoho CRM": 2,
+    "Freshsales": 3,
+    "Bitrix24": 4
   },
   "order": [
+    "HubSpot",
+    "Zoho CRM",
+    "Freshsales",
+    "Bitrix24",
     "Pipedrive"
   ],
-  "length": 1,
+  "length": 5,
   "method": "headings",
-  "hash": "3c1c7ad922dd7796",
-  "changed": "2026-10-26"
+  "hash": "6cd3b8ffeec67c16",
+  "changed": "2026-12-07"
 }

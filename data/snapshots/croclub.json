@@ -17,6 +17,7 @@
     "EngageBay": 3,
     "Agile CRM": 7,
     "Streak": 6,
+    "Bitrix24": 9,
     "ClickUp": 4
   },
   "order": [
@@ -27,10 +28,11 @@
     "Pipedrive",
     "Streak",
     "Agile CRM",
-    "Salesforce"
+    "Salesforce",
+    "Bitrix24"
   ],
-  "length": 8,
+  "length": 9,
   "method": "headings",
-  "hash": "1c2235398211fe4c",
-  "changed": "2026-11-30"
+  "hash": "e3bb1120781fc74d",
+  "changed": "2026-12-07"
 }

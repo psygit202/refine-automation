@@ -44,5 +44,10 @@
   "length": 15,
   "method": "numbered",
   "hash": "b0c4baf94d3cd329",
-  "changed": "2026-11-30"
+  "changed": "2026-11-30",
+  "last_failure": {
+    "date": "2026-12-07",
+    "status": "gone",
+    "http": 410
+  }
 }
