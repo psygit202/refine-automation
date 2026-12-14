@@ -1,7 +1,18 @@
 {
-  "date": "2026-12-07",
+  "date": "2026-12-14",
   "pages": 39,
   "events": [
+    {
+      "key": "dupple-startups:updated",
+      "kind": "page-updated",
+      "severity": "low",
+      "page": "dupple-startups",
+      "publisher": "Dupple",
+      "url": "https://dupple.com/learn/best-crm-for-startups",
+      "title": "Dupple: page updated 2026-11-18 → 2026-11-20",
+      "before": "2026-11-18",
+      "after": "2026-11-20"
+    },
     {
       "key": "bestcrmforstartups:fetch",
       "kind": "fetch",
@@ -12,6 +23,17 @@
       "title": "BestCRMforStartups: page now error (HTTP 0)",
       "before": "ok",
       "after": "error"
+    },
+    {
+      "key": "rework:updated",
+      "kind": "page-updated",
+      "severity": "low",
+      "page": "rework",
+      "publisher": "Rework",
+      "url": "https://resources.rework.com/tools/crm/best-crm-software-2026",
+      "title": "Rework: page updated 2026-02-23 → 2026-12-11",
+      "before": "2026-02-23",
+      "after": "2026-12-11"
     },
     {
       "key": "toolgrowth:fetch",
@@ -25,74 +47,30 @@
       "after": "blocked"
     },
     {
-      "key": "cognito-choisir:rank:Pipedrive",
+      "key": "leanb2btools:rank:Pipedrive",
       "kind": "rival-rank",
-      "severity": "medium",
-      "page": "cognito-choisir",
-      "publisher": "Hello Cognito",
-      "url": "https://www.hellocognito.fr/blog/comment-choisir-son-crm",
+      "severity": "low",
+      "page": "leanb2btools",
+      "publisher": "LeanB2BTools",
+      "url": "https://leanb2btools.com/tools/hubspot-alternatives-small-b2b-teams-2026/",
       "brand": "Pipedrive",
-      "direction": "down",
+      "direction": "removed",
       "source": "last run",
       "before": "#1",
-      "after": "#5",
-      "title": "Hello Cognito: Pipedrive #1 → #5",
+      "after": "not listed",
+      "title": "LeanB2BTools: Pipedrive #1 → not listed",
       "action": ""
     },
     {
-      "key": "cognito-choisir:list",
+      "key": "leanb2btools:list",
       "kind": "list-change",
       "severity": "low",
-      "page": "cognito-choisir",
-      "publisher": "Hello Cognito",
-      "url": "https://www.hellocognito.fr/blog/comment-choisir-son-crm",
-      "title": "Hello Cognito: list 1 → 5 items; added HubSpot, Zoho CRM, Freshsales, Bitrix24",
-      "before": "1",
-      "after": "5"
-    },
-    {
-      "key": "cognito-choisir:updated",
-      "kind": "page-updated",
-      "severity": "low",
-      "page": "cognito-choisir",
-      "publisher": "Hello Cognito",
-      "url": "https://www.hellocognito.fr/blog/comment-choisir-son-crm",
-      "title": "Hello Cognito: page updated 2026-06-11 → 2026-11-11",
-      "before": "2026-06-11",
-      "after": "2026-11-11"
-    },
-    {
-      "key": "expandi:fetch",
-      "kind": "fetch",
-      "severity": "low",
-      "page": "expandi",
-      "publisher": "Expandi",
-      "url": "https://expandi.io/blog/linkedin-crm/",
-      "title": "Expandi: page now gone (HTTP 410)",
-      "before": "ok",
-      "after": "gone"
-    },
-    {
-      "key": "myfeedin:list",
-      "kind": "list-change",
-      "severity": "low",
-      "page": "myfeedin",
-      "publisher": "MyFeedIn",
-      "url": "https://myfeedin.co/best-linkedin-chrome-extensions",
-      "title": "MyFeedIn: list 9 → 9 items; removed MyFeedIn",
-      "before": "9",
-      "after": "9"
-    },
-    {
-      "key": "croclub:list",
-      "kind": "list-change",
-      "severity": "low",
-      "page": "croclub",
-      "publisher": "CROClub",
-      "url": "https://croclub.com/tools/best-crm-software-startups/",
-      "title": "CROClub: list 8 → 9 items; added Bitrix24",
-      "before": "8",
-      "after": "9"
+      "page": "leanb2btools",
+      "publisher": "LeanB2BTools",
+      "url": "https://leanb2btools.com/tools/hubspot-alternatives-small-b2b-teams-2026/",
+      "title": "LeanB2BTools: list 4 → 1 items; removed Pipedrive, Zoho CRM, Notion",
+      "before": "4",
+      "after": "1"
     }
   ]
 }

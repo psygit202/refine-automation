@@ -5,7 +5,7 @@
   "http": 200,
   "title": "15 Best LinkedIn CRM Tools for 2026 (+ Free Options)",
   "dates": {
-    "modified": "2026-11-09",
+    "modified": "2026-12-03",
     "published": "2026-08-18"
   },
   "ranks": {
@@ -43,11 +43,6 @@
   ],
   "length": 15,
   "method": "numbered",
-  "hash": "b0c4baf94d3cd329",
-  "changed": "2026-11-30",
-  "last_failure": {
-    "date": "2026-12-07",
-    "status": "gone",
-    "http": 410
-  }
+  "hash": "4339645a1c4fa5ad",
+  "changed": "2026-12-14"
 }

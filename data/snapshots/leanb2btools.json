@@ -3,25 +3,19 @@
   "url": "https://leanb2btools.com/tools/hubspot-alternatives-small-b2b-teams-2026/",
   "status": "ok",
   "http": 200,
-  "title": "Best HubSpot Alternatives for Small B2B Teams (2026) - LeanB2BTools",
+  "title": "LEANB2B | Sales, marketing and service operations",
   "dates": {
-    "modified": "2026-10-24",
-    "published": "2026-04-14"
+    "modified": "",
+    "published": ""
   },
   "ranks": {
-    "Pipedrive": 1,
-    "Zoho CRM": 2,
-    "Close": 3,
-    "Notion": 4
+    "Close": 1
   },
   "order": [
-    "Pipedrive",
-    "Zoho CRM",
-    "Close",
-    "Notion"
+    "Close"
   ],
-  "length": 4,
-  "method": "numbered",
-  "hash": "aaabfe44b826580a",
-  "changed": "2026-12-07"
+  "length": 1,
+  "method": "headings",
+  "hash": "1a9beae24a117bd2",
+  "changed": "2026-12-14"
 }
