@@ -17,5 +17,10 @@
   "length": 1,
   "method": "headings",
   "hash": "1a9beae24a117bd2",
-  "changed": "2026-12-14"
+  "changed": "2026-12-14",
+  "last_failure": {
+    "date": "2026-12-21",
+    "status": "error",
+    "http": 0
+  }
 }

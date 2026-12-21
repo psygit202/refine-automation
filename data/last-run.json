@@ -1,18 +1,7 @@
 {
-  "date": "2026-12-14",
+  "date": "2026-12-21",
   "pages": 39,
   "events": [
-    {
-      "key": "dupple-startups:updated",
-      "kind": "page-updated",
-      "severity": "low",
-      "page": "dupple-startups",
-      "publisher": "Dupple",
-      "url": "https://dupple.com/learn/best-crm-for-startups",
-      "title": "Dupple: page updated 2026-11-18 → 2026-11-20",
-      "before": "2026-11-18",
-      "after": "2026-11-20"
-    },
     {
       "key": "bestcrmforstartups:fetch",
       "kind": "fetch",
@@ -23,17 +12,6 @@
       "title": "BestCRMforStartups: page now error (HTTP 0)",
       "before": "ok",
       "after": "error"
-    },
-    {
-      "key": "rework:updated",
-      "kind": "page-updated",
-      "severity": "low",
-      "page": "rework",
-      "publisher": "Rework",
-      "url": "https://resources.rework.com/tools/crm/best-crm-software-2026",
-      "title": "Rework: page updated 2026-02-23 → 2026-12-11",
-      "before": "2026-02-23",
-      "after": "2026-12-11"
     },
     {
       "key": "toolgrowth:fetch",
@@ -47,30 +25,26 @@
       "after": "blocked"
     },
     {
-      "key": "leanb2btools:rank:Pipedrive",
-      "kind": "rival-rank",
+      "key": "tribecrm:fetch",
+      "kind": "fetch",
       "severity": "low",
-      "page": "leanb2btools",
-      "publisher": "LeanB2BTools",
-      "url": "https://leanb2btools.com/tools/hubspot-alternatives-small-b2b-teams-2026/",
-      "brand": "Pipedrive",
-      "direction": "removed",
-      "source": "last run",
-      "before": "#1",
-      "after": "not listed",
-      "title": "LeanB2BTools: Pipedrive #1 → not listed",
-      "action": ""
+      "page": "tribecrm",
+      "publisher": "Tribe CRM",
+      "url": "https://tribecrm.eu/blog/what-are-the-best-alternatives-to-hubspot/",
+      "title": "Tribe CRM: page now blocked (HTTP 403)",
+      "before": "ok",
+      "after": "blocked"
     },
     {
-      "key": "leanb2btools:list",
-      "kind": "list-change",
+      "key": "leanb2btools:fetch",
+      "kind": "fetch",
       "severity": "low",
       "page": "leanb2btools",
       "publisher": "LeanB2BTools",
       "url": "https://leanb2btools.com/tools/hubspot-alternatives-small-b2b-teams-2026/",
-      "title": "LeanB2BTools: list 4 → 1 items; removed Pipedrive, Zoho CRM, Notion",
-      "before": "4",
-      "after": "1"
+      "title": "LeanB2BTools: page now error (HTTP 0)",
+      "before": "ok",
+      "after": "error"
     }
   ]
 }
